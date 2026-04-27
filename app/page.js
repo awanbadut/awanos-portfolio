@@ -30,7 +30,7 @@ export default function Home() {
 
       {/* BOOT */}
       <div id="boot">
-        <div className="boot-logo">AWANOS</div>
+        <div className="boot-logo">AwanOS</div>
         <div className="boot-sub">PERSONAL DEVOPS PORTFOLIO SYSTEM v1.0</div>
         <div className="boot-bar-bg"><div className="boot-bar-fill" id="bbar"></div></div>
         <div className="boot-msg" id="bmsg"></div>
